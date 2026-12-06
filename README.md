@@ -1,16 +1,14 @@
-## Hi there 👋
 
-<!--
-**ankitarajput8282-cell/ankitarajput8282-cell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Ankita Rajput👋
 
-Here are some ideas to get you started:
+### MCA Student | Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile!
+
+I'm a passionate learner interested in software development and programming. I enjoy learning new technologies and building practical projects.
+
+- 🌱 Currently learning Python and Java
+- 💻 Building Python GUI applications
+- 🎯 Improving my programming and problem-solving skills
+- 🚀 Interested in software development and new technologies
+
