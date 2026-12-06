@@ -50,22 +50,7 @@ I'm a passionate learner interested in software development and programming. I e
 
 ## 🚀 My Projects
 
-### 1. Python GUI Calculator
-A simple and user-friendly calculator developed using Python and Tkinter.
-
-**Features:**
-- Addition, Subtraction, Multiplication and Division
-- Decimal calculations
-- Clear and Delete buttons
-- Attractive GUI design
-
-**Technologies:** Python, Tkinter
-
-[View Project](https://github.com/ankitarajputB82-cell/calculator)
-
----
-
-### 2. Smart Civic Problem Detection and Consolidation System
+ Smart Civic Problem Detection and Consolidation System
 
 An academic project designed to help citizens report civic problems and identify duplicate complaints.
 
